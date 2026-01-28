@@ -1,0 +1,64 @@
+name: novusurge_inspection
+description: NovuSurge Inspection Module
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+
+  mobile_scanner: ^5.0.3
+
+  # UI
+  cupertino_icons: ^1.0.2
+
+  # Local DB
+  sqflite: ^2.2.0
+  path_provider: ^2.0.15
+  path: ^1.8.2
+
+  # Camera / Images
+  image_picker: ^0.8.7+4
+
+  # QR Scanner (placeholder - choose one in real app)
+  # qr_code_scanner: ^0.7.0
+
+  # Geolocation
+  geolocator: ^9.0.2
+  geocoding: ^2.0.4
+
+  # HTTP (for sync)
+  http: ^1.6.0
+
+  # JSON serialization (optional)
+  json_annotation: ^4.8.0
+
+  # Internationalization / Date formatting
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.6
+  json_serializable: ^6.6.0
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icons/novusurge_logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icons/novusurge_logo.png"
+
+flutter:
+  assets:
+      - assets/images/
+      - assets/data/concessionaires.json
+      - assets/images/novulutions_logo.png
+  uses-material-design: true
